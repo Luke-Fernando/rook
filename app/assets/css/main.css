@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  /* This tells Nuxt Fonts to go grab these from Google */
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Lora", serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-cascadia: "Cascadia Mono", sans-serif;
+}
+
+.prose {
+  font-family: var(--font-serif);
+}
